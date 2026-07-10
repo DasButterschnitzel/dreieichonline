@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immobiliendatenbank | Dreieich.online</title>
+<meta name="description" content="Dreieich.online – das Informationsportal für die Stadt Dreieich.">
+<link rel="icon" type="image/svg+xml" href="assets/img/seal.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="page">
+  <header class="site-header">
+    <img class="seal" src="assets/img/seal.svg" alt="Stadtsiegel Dreieich">
+    <div class="brand">
+      <a href="index.html" class="logo" style="text-decoration:none;">
+        <span class="word">Dr</span><span class="e-swirl">e</span><span class="word">i</span><span class="e-swirl">e</span><span class="word">ich</span><span class="dotonline">.online</span>
+      </a>
+      <div class="tagline">DAS PORTAL FÜR DIE STADT DREIEICH</div>
+      <div class="dots-row"><span style="background:#f48fc9"></span><span style="background:#f2a0c8"></span><span style="background:#eab0d0"></span><span style="background:#e0b8de"></span><span style="background:#d6c0ea"></span><span style="background:#cdc8f2"></span><span style="background:#c4d0f8"></span><span style="background:#bcd8fc"></span><span style="background:#b6ddfe"></span><span style="background:#b0e0ff"></span><span style="background:#c0e2ff"></span><span style="background:#dbeaff"></span></div>
+    </div>
+    <nav class="topnav"><a class="active" href="immobiliendatenbank.html">Immobilien-<br>datenbank</a><a class="" href="ansprechpartner.html">Ansprech-<br>partner</a><a class="" href="fakten-zahlen.html">Fakten und<br>Zahlen</a></nav>
+  </header>
+  <div class="body-row">
+    <aside class="sidebar">
+      <ul class="sidenav"><li class=" "><a class="navbtn" href="index.html">Home</a></li><li class=" has-flyout"><a class="navbtn" href="verkehrsanbindung.html">Verkehrs-anbindung</a><ul class="flyout"><li class=""><a class="" href="uebersicht-grossraum.html">Übersicht Großraum</a></li><li class=""><a class="" href="uebersicht-nahbereich.html">Übersicht Nahbereich</a></li><li class="has-flyout"><a class="" href="verkehrsanbindung.html">Verkehrsmittel</a><ul class="flyout"><li class=""><a class="" href="busanbindung.html">Busanbindung</a></li><li class=""><a class="" href="bahnanbindung.html">Bahnanbindung</a></li><li class=""><a class="" href="fluganbindung.html">Fluganbindung</a></li></ul></li></ul></li><li class=" "><a class="navbtn" href="leben-in-dreieich.html">Leben in Dreieich</a></li><li class=" "><a class="navbtn" href="infrastruktur.html">Infra-struktur</a></li><li class=" has-flyout"><a class="navbtn" href="soziales-umfeld.html">Soziales Umfeld</a><ul class="flyout"><li class=""><a class="" href="schulen-kindergaerten.html">Schulen/Kindergärten</a></li><li class=""><a class="" href="sozialstruktur.html">Sozialstruktur Einwohner</a></li></ul></li><li class=" "><a class="navbtn" href="schulung-ausbildung.html">Schulung Ausbildung</a></li><li class=" "><a class="navbtn" href="pressemitteilungen.html">Presse. mitteilung</a></li><li class=" "><a class="navbtn" href="aufbauhilfe.html">Aufbau-hilfe</a></li><li class=" "><a class="navbtn" href="mittelstandsfoerderung.html">Mittelstands-förderung</a></li><li class=" "><a class="navbtn" href="unternehmen.html">Unter-nehmen</a></li><li class=" "><a class="navbtn" href="kritik-anregungen.html">Kritik und Anregungen</a></li></ul>
+      <form class="searchbox" action="#" onsubmit="return false;">
+        <input type="text" placeholder="Suchbegriff" aria-label="Suche">
+        <button type="submit" class="btn-gray">Suchen</button>
+      </form>
+      <div class="sidebar-deco"><span class="b1"></span><span class="b2"></span><span class="b3"></span><span class="b4"></span></div>
+    </aside>
+    <main class="content">
+      <div class="titlebar">Immobiliendatenbank Dreieich</div>
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">-</span><span class="current">Immobiliendatenbank</span></div>
+      
+    <div class="quicklinks">Bitte geben Sie Ihre Anzeige ein. Beachten Sie unsere Bedingungen am Ende dieser Seite.</div>
+    <form class="form-retro" style="margin-top:14px;" action="#" onsubmit="showThanks2(event)">
+      <div class="row">
+        <label for="objekttyp">Objekttyp:</label>
+        <select id="objekttyp" name="objekttyp">
+          <option>Gewerbeimmobilien</option>
+          <option>Wohnimmobilien</option>
+          <option>Grundstücke</option>
+          <option>Büroflächen</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="art">Veräußerungsart:</label>
+        <select id="art" name="art">
+          <option>Vermieten</option>
+          <option>Verkaufen</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="lage">Lage/Stadtteil:</label>
+        <select id="lage" name="lage">
+          <option>Sprendlingen</option>
+          <option>Dreieichenhain</option>
+          <option>Götzenhain</option>
+          <option>Buchschlag</option>
+          <option>Offenthal</option>
+        </select>
+      </div>
+      <div class="row"><label for="strasse2">Straße/Hausnr.:</label><input type="text" id="strasse2" name="strasse"></div>
+      <div class="row"><label for="groesse">Größe in m&sup2;:</label><input type="text" id="groesse" name="groesse"></div>
+      <div class="row"><label for="preis">Preis (Gesamt):</label><input type="text" id="preis" name="preis"></div>
+      <div class="row" style="align-items:flex-start;"><label for="anzeigentext">Anzeigentext (max. 400 Zeichen):</label><textarea id="anzeigentext" name="anzeigentext" rows="4"></textarea></div>
+      <div class="row"><label for="tel2">Telefon:</label><input type="tel" id="tel2" name="tel"></div>
+      <div class="row"><label for="email2">E-Mail:</label><input type="email" id="email2" name="email"></div>
+      <div class="actions">
+        <button type="submit" class="btn-gray">Anzeige einstellen</button>
+        <button type="reset" class="btn-gray">Zurücksetzen</button>
+      </div>
+      <div id="thanksMsg2" style="display:none;margin-top:12px;font-weight:bold;color:#1a7a3a;">Ihre Anzeige wurde übermittelt!</div>
+    </form>
+    <script>
+      function showThanks2(e){ e.preventDefault(); document.getElementById('thanksMsg2').style.display='block'; }
+    </script>
+    <div class="prose" style="margin-top:14px;">
+      <p>Generell ist das Aufgeben einer Anzeige für den Anbieter kostenfrei. Dies ist jedoch keine Werbeplattform. Bitte entfernen Sie Ihre Anzeige, sobald das betreffende Objekt veräußert ist.</p>
+    </div>
+    
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div>&copy; 2026 Dreieich.online &middot; <a href="impressum.html">Impressum</a> &middot; <a href="datenschutz.html">Datenschutz</a> &middot; Optimiert für 1024&times;768</div>
+    <div>Letzte Aktualisierung: 10. Juli 2026 &nbsp; Besucher: <span class="hitcounter">004821</span></div>
+  </footer>
+</div>
+</body>
+</html>
