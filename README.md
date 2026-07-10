@@ -2,6 +2,8 @@
 
 Ein statisches Stadtportal für Dreieich im Retro-Stil früher 2000er-Jahre-Websites – reines HTML/CSS ohne Build-Schritt.
 
+Live: https://dasbutterschnitzel.github.io/dreieichonline/
+
 ## Struktur
 
 - `index.html` sowie alle weiteren `*.html`-Dateien im Wurzelverzeichnis sind die einzelnen Unterseiten.
