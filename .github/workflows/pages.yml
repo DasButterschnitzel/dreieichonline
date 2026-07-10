@@ -1,3 +1,4 @@
+# Deploys the static site in this repo to GitHub Pages on every push to main.
 name: Deploy to GitHub Pages
 
 on:
